@@ -1,0 +1,227 @@
+/* Reset dasar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Banner */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(83, 15, 77, 0.8), rgba(0, 0, 0, 0));
+    z-index: 1;
+}
+
+.banner-title {
+    position: absolute;
+    top: 80%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    text-align: center;
+    z-index: 2;
+}
+
+/* Form Kirim Pesan */
+.contact-form {
+    padding: 50px 20px;
+    text-align: left;
+    margin-left: 300px;
+    background-color: #ffffff;
+}
+
+.contact-form h2 {
+    font-size: 2em;
+    margin-bottom: 80px;
+    color: #472545;
+}
+
+.contact-form form {
+    max-width: 1000px;
+    margin: 10 auto;
+    text-align: left;
+}
+
+.contact-form .form-group {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+.contact-form .form-item {
+    flex: 1;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 1.2em;
+    color: #472545;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 85%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none; /* Hilangkan border */
+    border-bottom: 2px solid #ccc; /* Hanya garis bawah */
+    border-radius: 0; /* Hilangkan radius */
+    font-size: 1em;
+    background: transparent;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-bottom: 2px solid #472545; /* Ubah warna garis bawah saat fokus */
+}
+
+.contact-form textarea {
+    resize: none; /* Nonaktifkan resize */
+}
+
+.contact-form .form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Tombol Kirim Pesan */
+.contact-form .submit-btn {
+    padding: 14px 42px;
+    background-color: transparent; /* Latar belakang transparan */
+    color: transparent; /* Membuat teks transparan agar gradasi terlihat */
+    font-size: 1em;
+    font-weight: normal;
+    border: 2px solid transparent; /* Membuat border transparan untuk tombol */
+    border-radius: 25px; /* Membuat tombol berbentuk oval */
+    background-image: linear-gradient(to right, #472545, #4e96f5); /* Gradasi dari ungu ke biru pada teks */
+    background-clip: text; /* Menerapkan gradasi ke teks */
+    cursor: pointer;
+    border: 2px solid #4e96f5; /* Menambahkan border dengan warna biru */
+    margin-right: 300px;
+}
+
+/* Garis Pemisah */
+.divider {
+    border: 0; /* Menghapus border default */
+    border-top: 1px solid #e3e3e3; /* Menambahkan garis tipis berwarna ungu gelap */
+    margin: 100px auto; /* Memberikan jarak atas dan bawah */
+    width: 80%; /* Mengatur lebar garis agar tidak terlalu lebar */
+}
+
+/* Hamburger menu default (disembunyikan pada layar besar) */
+.hamburger-menu {
+    display: none; /* Disembunyikan pada layar besar */
+    position: absolute; /* Pastikan posisinya bisa diatur */
+    top: 20px; /* Sesuaikan jarak dari atas */
+    right: 20px; /* Tempatkan di sebelah kanan */
+    z-index: 2000; /* Pastikan di atas elemen lain */
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger-menu span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white; /* Ubah warna sesuai tema */
+    margin: 4px 0;
+}
+
+/* Lokasi Kantor */
+.locations {
+    padding: 1s0px 20px;
+    background-color: white; /* Warna latar belakang lembut */
+    text-align: left;
+    margin-left: 300px;
+    
+}
+
+.locations h2 {
+    font-size: 1.7em;
+    margin-bottom: 80px;
+    color: #333;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.location {
+    margin-bottom: 40px;
+    text-align: left;
+    max-width: 8000px;
+    margin: 0 auto 40px; /* Center alignment */
+    padding-bottom: 20px;
+}
+
+.location h3 {
+    font-size: 1.5em;
+    color: #472545; /* Warna ungu gelap */
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.location p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Responsif: Tampilan layar kecil */
+@media (max-width: 768px) {
+    .hamburger-menu {
+        display: flex; /* Tampilkan hamburger menu */
+        position: absolute;
+        top: 20px; /* Sesuaikan jarak dari atas */
+        right: 20px; /* Tempatkan di sebelah kanan */
+        z-index: 2000; /* Pastikan di atas elemen lain */
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none; /* Sembunyikan menu default */
+    }
+
+    nav ul.show {
+        display: flex; /* Tampilkan menu saat hamburger diklik */
+        flex-direction: column;
+        background: linear-gradient(to right, #46074e, #197bd0); /* Gradasi dari ungu ke biru tua */
+        position: fixed; /* Tetap di viewport */
+        top: 90px; /* Tepat di bawah header */
+        left: 0;
+        right: 0;
+        padding: 10px 0;
+        z-index: 1000;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+        height: auto; /* Tinggi sesuai isi menu */
+        overflow-y: auto; /* Scroll jika menu terlalu panjang */
+    }
+
+    nav ul.show li {
+        margin: 1px 0;
+        text-align: center; /* Menu rata tengah */
+    }
+}

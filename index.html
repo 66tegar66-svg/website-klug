@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klug</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Klug</div>
+        <div class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>       
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>    
+                <li><a href="#">Layanan Kami</a></li>
+                <li><a href="#">Artikel</a></li>                
+                <li><a href="hubungi.html">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+        <div class="daftar">
+            <div class="search-container">
+                <svg xmlns="http://www.w3.org/2000/svg" class="search-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" placeholder="Ketik pencarian">
+            </div>
+            <button>DAFTAR ON-LINE</button>
+        </div>           
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const hamburgerMenu = document.querySelector(".hamburger-menu");
+                const navMenu = document.querySelector("nav ul");
+        
+                hamburgerMenu.addEventListener("click", () => {
+                    navMenu.classList.toggle("show"); // Tambahkan atau hapus kelas "show"
+                });
+            });
+        </script>
+        
+    </header>
+    
+    <main>
+        <section class="banner">
+            <img src="picgedung/picgedung.png" alt="Castle">
+            <div class="banner-text">
+                <h1>
+                    INGINKAH KULIAH DAN BERKARIR<br>
+                    DI LUAR NEGERI?
+                </h1>
+                <button>SELENGKAPNYA <span>&#x25BC;</span></button>
+            </div>              
+        
+        <!-- Additional sections for Tentang Kami and Hubungi Kami can go here -->
+    </main>
+
+<section class="about">
+    <h2>TENTANG KAMI</h2>
+    <p>INAKLUG adalah Konsultan Pendidikan Internasional di Indonesia yang sudah memberangkatkan lebih dari 3000 mahasiswa Indonesia yang ingin kuliah, perjalanan wisata, dan berkarir di negara maju di dunia.</p>
+</section>
+</main>
+
+<!-- Garis Pemisah -->
+<hr class="divider">
+
+<!-- gambar tentang kami di halaman home-->
+<section class="services">
+    <h2>LAYANAN KAMI</h2>
+    <div class="service-container">
+        <div class="service-item">
+            <img src="piclayanankami/bachelor.png" alt="Studi S1 - Bachelor">
+            <p>Studi S1 - Bachelor</p>
+        </div>
+        <div class="service-item">
+            <img src="piclayanankami/master.png" alt="Studi S2 - Master">
+            <p>Studi S2 - Master</p>
+        </div>
+        <div class="service-item">
+            <img src="piclayanankami/phd.png" alt="Studi S3 - Ph.D">
+            <p>Studi S3 - Ph.D</p>
+        </div>
+        <div class="service-item">
+            <img src="piclayanankami/kursus.png" alt="Kursus Bahasa Asing">
+            <p>Kursus Bahasa Asing</p>
+        </div>
+        <div class="service-item">
+            <img src="piclayanankami/studytour.png" alt="Study Tour">
+            <p>Study Tour</p>
+        </div>
+        <div class="service-item">
+            <img src="piclayanankami/ausbildung.png" alt="Ausbildung">
+            <p>Ausbildung</p>
+        </div>
+    </div>
+</section>
+
+<!-- Mitra Kami -->
+<section class="partners">
+    <h2>MITRA KAMI</h2>
+    <div class="partners-container">
+        <div class="partner-item">
+            <img src="mitra/mitra1.png" alt="mitra 1">
+        </div>
+        <div class="partner-item">
+            <img src="mitra/mitra2.png" alt="mitra 2">
+        </div>
+        <div class="partner-item">
+            <img src="mitra/mitra3.png" alt="mitra 3">
+        </div>
+        <div class="partner-item">
+            <img src="mitra/mitra4.png" alt="mitra 4">
+        </div>
+    </div>
+
+<!-- CTA - Mulai Konsultasi -->
+<section class="cta">
+    <div>
+        <p>GRATIS KONSELING STUDI DI LUAR NEGERI !!!</p>
+        <p>Konsultasi seputar kuliah / bekerja di Luar Negeri</p>
+    </div>
+    <button>Mulai Konsultasi</button>
+</section>
+
+<!-- Artikel Terbaru -->
+<section class="articles">
+    <h2>ARTIKEL TERBARU</h2>
+    <div class="articles-container">
+        <div class="article-item">
+            <img src="foto_artikel/artikel1.jpg" alt="Artikel 1">
+            <p>5 Fakta yang Harus Kamu Ketahui Sebelum Studi ke Jerman</p>
+        </div>
+        <div class="article-item">
+            <img src="foto_artikel/artikel2.jpg" alt="Artikel 2">
+            <p>Uni Eropa Menghadapi Virus Korona</p>
+        </div>
+        <div class="article-item">
+            <img src="foto_artikel/artikel3.jpg" alt="Artikel 3">
+            <p>Belajar Bahasa Jerman Bersama Goethe Institut</p>
+        </div>
+        <div class="article-item">
+            <img src="foto_artikel/artikel4.jpg" alt="Artikel 4">
+            <p>Apa Itu Gates Cambridge? Yuk Cari Tahu</p>
+        </div>
+    </div>
+</section>
+
+  <!-- Tombol Artikel Lainnya -->
+  <div class="view-more-container">
+    <button class="view-more-btn">ARTIKEL LAINNYA</button>
+</div>
+</section>
+
+<!-- Garis Pemisah -->
+<hr class="divider">
+
+<!-- Hubungi Kami -->
+<section class="contact">
+    <h2>HUBUNGI KAMI</h2>
+    <p>KANTOR PUSAT</p>
+    <p>Gedung Ir. H. M. Suseno - Jl. R.P Soeroso No.6, Menteng, Jakarta Pusat</p>
+    <p>Phone : (+62 21) 398 38706 - Fax: (+62 21) 316 1701</p>
+    <p>Hotline: +6281519040071 / +628119998167</p>
+
+    <!-- Tombol Lokasi Kami dan Kirim Pesan -->
+    <div class="contact-buttons">
+        <button class="contact-btn" id="lokasi-kami">LOKASI KAMI</button>
+        <button class="contact-btn" id="kirim-pesan">KIRIM PESAN</button>
+    </div>
+</section>
+
+<!-- Banner Paling Bawah -->
+<section class="footer-banner">
+    <div class="footer-banner-content">
+        <h2>Tegar Maulana [41823010144]</h2>
+    </div>
+</section>

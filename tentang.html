@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami</title>
+    <link rel="stylesheet" href="styles.css"> <!-- CSS utama -->
+    <link rel="stylesheet" href="tentang.css"> <!-- CSS khusus halaman Tentang Kami -->
+</head>
+<body>
+    <!-- Header (Sama seperti Home) -->
+    <header class="header">
+        <div class="logo">Klug</div>
+        <div class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html" class="active">Tentang Kami</a></li>
+                <li><a href="#">Layanan Kami</a></li>
+                <li><a href="#">Artikel</a></li>                
+                <li><a href="hubungi.html">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+        <div class="daftar">
+            <div class="search-container">
+                <svg xmlns="http://www.w3.org/2000/svg" class="search-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" placeholder="Ketik pencarian">
+            </div>
+            <button>DAFTAR ON-LINE</button>
+        </div>
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const hamburgerMenu = document.querySelector(".hamburger-menu");
+                const navMenu = document.querySelector("nav ul");
+        
+                hamburgerMenu.addEventListener("click", () => {
+                    navMenu.classList.toggle("show"); // Tambahkan atau hapus kelas "show"
+                });
+            });
+        </script>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <img src="pic_tentangkami/pictentangkami.jpg" alt="Banner Tentang Kami">
+        <div class="overlay"></div>
+        <h1 class="banner-title">TENTANG KAMI</h1>
+    </section>    
+
+    <!-- Konten Tambahan -->
+    <main>
+        <section class="profil">
+            <h2>PROFIL</h2>
+            <p>
+                Didirikan pada tahun 2018, Ini membuktikan bahwa INAKLUG merupakan Konsultan Pendidikan Internasional yang berpengalaman, terbesar, terpercaya dan juga memiliki jam terbang tinggi untuk melayani para anak-anak muda indonesia untuk menuntut ilmu di berbagai negara maju dunia.
+            </p>
+        </section>
+    </main>
+
+    <!-- Visi dan Misi -->
+    <section class="visi-misi">
+        <div class="visi">
+            <img src="pic_visimisi//visi.png" alt="Visi">
+            <h3>VISI</h3>
+            <p>
+                Membangun Sumber Daya Indonesia yang mempunyai daya saing tinggi, tangguh secara internasional untuk menghadapi persaingan di era globalisasi serta membangun karakter pemimpin Indonesia masa depan yang tangguh, mandiri, dan profesional.
+            </p>
+        </div>
+        <div class="misi">
+            <img src="pic_visimisi//misi.png" alt="Misi">
+            <h3>MISI</h3>
+            <p>
+                Memfasilitasi siswa Indonesia untuk mengenyam pendidikan di berbagai perguruan tinggi di lebih dari 25 negara maju di dunia dengan layanan yang profesional.
+                <br><br>
+                Memberikan bantuan konsultasi terhadap siswa/i Indonesia dalam mempersiapkan studinya dari berbagai aspek, baik aspek sosial, budaya, maupun pendidikan.
+            </p>
+        </div>
+    </section>
+</main>
+
+  <!-- Tombol Artikel Lainnya -->
+  <div class="view-more-container">
+    <button class="view-more-btn">LAYANAN KAMI</button>
+</div>
+</section>
+
+<!-- Garis Pemisah -->
+<hr class="divider">
+
+<!-- Hubungi Kami -->
+<section class="contact">
+    <h2>HUBUNGI KAMI</h2>
+    <p>KANTOR PUSAT</p>
+    <p>Gedung Ir. H. M. Suseno - Jl. R.P Soeroso No.6, Menteng, Jakarta Pusat</p>
+    <p>Phone : (+62 21) 398 38706 - Fax: (+62 21) 316 1701</p>
+    <p>Hotline: +6281519040071 / +628119998167</p>
+
+    <!-- Tombol Lokasi Kami dan Kirim Pesan -->
+    <div class="contact-buttons">
+        <button class="contact-btn" id="lokasi-kami">LOKASI KAMI</button>
+        <button class="contact-btn" id="kirim-pesan">KIRIM PESAN</button>
+    </div>
+</section>
+
+<!-- Banner Paling Bawah -->
+<section class="footer-banner">
+    <div class="footer-banner-content">
+        <h2>Tegar Maulana [41823010144]</h2>
+    </div>
+</section>
